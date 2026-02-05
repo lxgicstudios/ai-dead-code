@@ -1,6 +1,6 @@
 {
   "name": "ai-dead-code",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Find unused exports, functions, and variables in your JavaScript/TypeScript codebase",
   "main": "index.js",
   "bin": {

@@ -114,6 +114,24 @@ Total functions found: 512
 3. **Check entry points** - main.ts, app.tsx are intentionally exported
 4. **Run regularly** - prevents dead code accumulation
 
+## FAQ
+
+### Will it delete my code?
+
+No. ai-dead-code only reports findings. You decide what to delete. Always review suggestions before removing anything.
+
+### Why does it flag code I know is used?
+
+Some code is used dynamically (string-based imports, reflection, entry points). Use `--exports-only` for higher confidence results.
+
+### Does it support monorepos?
+
+Yes. Run it in each package directory, or scan the entire repo with `--ignore` to skip vendor/generated code.
+
+### How is this different from ESLint's no-unused-vars?
+
+ESLint checks within a single file. ai-dead-code finds exports that are never imported anywhere in your entire codebase.
+
 ## License
 
 MIT

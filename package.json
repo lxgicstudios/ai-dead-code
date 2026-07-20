@@ -13,7 +13,15 @@
     "cleanup",
     "cli",
     "lint",
-    "refactor"
+    "refactor",
+    "ai",
+    "developer-tools",
+    "devtools",
+    "typescript",
+    "javascript",
+    "code-quality",
+    "automation",
+    "analysis"
   ],
   "author": "LXGIC Studios",
   "license": "MIT",

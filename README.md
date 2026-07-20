@@ -2,6 +2,15 @@
 
 Find unused exports, functions, and variables in your JavaScript/TypeScript codebase.
 
+
+## Works With
+
+- 🤖 Claude / Claude Code
+- 🔵 Cursor
+- 💚 GPT / ChatGPT
+- ⚡ Copilot
+- 🧩 MCP servers
+
 ## Install
 
 ```bash
